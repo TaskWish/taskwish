@@ -65,7 +65,7 @@ export function Landing() {
 }
 
 function WorkflowCard({ icon, title, command, children }: { icon: React.ReactNode; title: string; command: string; children: React.ReactNode }) {
-  const sourceUrl = `https://github.com/yama-otoko/taskwish/tree/main/packages/create-project/templates/${command}`;
+  const sourceUrl = `https://github.com/TaskWish/taskwish/tree/main/packages/create-project/templates/${command}`;
 
   return <article className="workflow-card"><div className="workflow-card-head"><span>{icon}</span><h3>{title}</h3><code>{command}</code></div><div className="mini-diagram">{children}</div><a className="workflow-card-link" href={sourceUrl} target="_blank" rel="noreferrer">Explore this use case <ArrowRight size={13} /></a></article>;
 }
